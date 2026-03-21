@@ -27,3 +27,27 @@ This is a frontend-based project. Backend and database integration (PHP & MySQL)
 
 ### Report Page
 ![Report](image/report.png)
+
+## 📌 Note
+
+This is a frontend-based project.  
+Backend and database integration (PHP & MySQL) will be added in future versions.
+
+---
+
+## 🤝 Contributors
+
+This project was developed by:
+
+- Kartik Sharma  
+- Kunal Bhansali  
+
+---
+
+## 📬 Contact
+
+- 🔗 LinkedIn: www.linkedin.com/in/kartik-sharma003  
+
+---
+
+⭐ If you like this project, give it a star!
