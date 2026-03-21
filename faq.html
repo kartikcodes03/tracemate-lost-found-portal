@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Audiowide|Sofia|Trirong| Montserrat|Roboto|Open+Sans|Lato|Montserrat|Raleway|Poppins|sanchez">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+
+  <title>Lost&Found</title>
+  <style>
+    .navbar-nav .nav-link:hover {
+      color: #6c757d !important;
+    }
+  </style>
+</head>
+<body id="register-form">
+   <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+  <div class="container-fluid">
+    <h2 class="logo-text" style="display: flex; align-items: center; gap: 8px;">
+        <a href="home.html">
+          <img src="image/logo.png" alt="TraceMate Logo" class="logo" style="height: 50px; width: auto; margin-left:20px;">
+        </a>
+        
+      </h2>
+  <a class="navbar-brand" href="home.html">TraceMate</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="collapsibleNavbar">
+    <ul class="navbar-nav ">
+    <li class="nav-item">
+      <a class="nav-link text-white" href="home.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link text-white" href="browse.html">Browse Items</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link text-white" href="faq.html">FAQs</a>
+    </li> 
+    <li class="nav-item">
+      <a class="nav-link text-white" href="report.html">Report Issue</a>
+    </li> 
+    <li class="nav-item">
+      <a class="nav-link text-white" href="login.html">Login</a>
+    </li>
+    </ul>
+    <div class="registerbtn">
+     <button type="button" class="btn" id="registerbtn" style="background-color: #bfd7bf; color: #000; border: none;">
+      <a class="nav-link text-black" href="register.html" style="color: #000;">Register</a>
+    </button>
+    </div>
+  </div>
+  </div>
+</nav>
+<div></div>
+
+<div class="container mt-3 p-5  margin-left-right-40%">
+    <h1 class ="text-center mt-3" style="font-weight: bold; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;">Frequently Asked Questions</h1>
+    <p class="text-center text-secondary">Find answers to common questions about using FindIt</p>
+</div>
+
+
+<ul class="nav nav-tabs" id="myTab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active text-dark" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab" aria-controls="home" aria-selected="true">General</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="true">Posting Items</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="searching-tab" data-bs-toggle="tab" data-bs-target="#searching" type="button" role="tab" aria-controls="searching" aria-selected="true">Searching & Browsing</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="safety-tab" data-bs-toggle="tab" data-bs-target="#safety" type="button" role="tab" aria-controls="safety" aria-selected="true">Safety & Privacy</button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="account-tab" data-bs-toggle="tab" data-bs-target="#account" type="button" role="tab" aria-controls="account" aria-selected="true">Account Management </button>
+  </li>
+
+  <li class="nav-item" role="presentation">
+    <button class="nav-link text-dark" id="technical-tab" data-bs-toggle="tab" data-bs-target="#technical" type="button" role="tab" aria-controls="technical" aria-selected="true">Technical Support</button>
+  </li>
+</ul>
+
+<div class="tab-content" id="myTabContent">
+  <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
+    <div class="container mt-3">
+      <div id="accordionGeneral">
+        <div class="card">
+          <div class="card-header">
+            <a class="btn" data-bs-toggle="collapse" href="#collapseGeneralOne">
+              What is FindIt?
+            </a>
+          </div>
+          <div id="collapseGeneralOne" class="collapse show" data-bs-parent="#accordionGeneral">
+            <div class="card-body">
+              FindIt is a community-driven lost and found platform that helps people reconnect with their lost belongings. Users can post items they've lost or found, search through listings, and contact item owners directly.
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseGeneralTwo">
+              Is FindIt free to use?
+            </a>
+          </div>
+          <div id="collapseGeneralTwo" class="collapse" data-bs-parent="#accordionGeneral">
+            <div class="card-body">
+              Yes, FindIt is completely free to use. You can register, post items, search, and contact other users without any charges.
+            </div>
+          </div>
+        </div>
+        
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseGeneralThree">
+              How do I get started?
+            </a>
+          </div>
+          <div id="collapseGeneralThree" class="collapse" data-bs-parent="#accordionGeneral">
+            <div class="card-body">
+              Simply create a free account by clicking the "Register" button. Once registered, you can immediately start posting lost or found items and browsing through existing listings.
+            </div>
+          </div>
+        </div>
+
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseGeneralFour">
+              What types of items can I post?
+            </a>
+          </div>
+          <div id="collapseGeneralFour" class="collapse" data-bs-parent="#accordionGeneral">
+            <div class="card-body">
+              You can post any type of lost or found item including electronics, personal items, documents, clothing, jewelry, books, and more. We have categories to help organize different types of items.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+    <div class="container mt-3">
+      <div id="accordionPosting">
+        <div class="card">
+          <div class="card-header">
+            <a class="btn" data-bs-toggle="collapse" href="#collapsePostingOne">
+              How do I post a lost item?
+            </a>
+          </div>
+          <div id="collapsePostingOne" class="collapse show" data-bs-parent="#accordionPosting">
+            <div class="card-body">
+              After logging in, go to the "Post Item" page, select "Lost Item", fill in the details including title, description, category, location, date lost, and your contact information. Click "Post Item" to publish your listing.
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapsePostingTwo">
+              How do I post a found item?
+            </a>
+          </div>
+          <div id="collapsePostingTwo" class="collapse" data-bs-parent="#accordionPosting">
+            <div class="card-body">
+              Similar to posting a lost item, go to "Post Item", select "Found Item", and provide details about what you found including where and when you found it, along with your contact information.
+            </div>
+          </div>
+        </div>
+
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapsePostingThree">
+              Can I edit my posted items?
+            </a>
+          </div>
+          <div id="collapsePostingThree" class="collapse" data-bs-parent="#accordionPosting">
+            <div class="card-body">
+              Yes, you can manage your posted items through your Dashboard. You can update the status (active, claimed, resolved) and delete items when needed.
+            </div>
+          </div>
+        </div>
+
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapsePostingFour">
+              How long do my posts stay active?
+            </a>
+          </div>
+          <div id="collapsePostingFour" class="collapse" data-bs-parent="#accordionPosting">
+            <div class="card-body">
+              Posts remain active until you manually update their status or delete them. We recommend updating the status to "claimed" or "resolved" once the item has been returned to its owner.
+            </div>
+          </div>
+        </div>
+
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapsePostingFive">
+              What information should I include in my post?
+            </a>
+          </div>
+          <div id="collapsePostingFive" class="collapse" data-bs-parent="#accordionPosting">
+            <div class="card-body">
+              Include as much detail as possible: item name, detailed description, color, size, distinguishing features, exact location where lost/found, date, and reliable contact information.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-pane fade" id="searching" role="tabpanel" aria-labelledby="searching-tab">
+   <div class="container mt-3">
+      <div id="accordionSearching">
+        <div class="card">
+          <div class="card-header">
+            <a class="btn" data-bs-toggle="collapse" href="#collapseSearchingOne">
+              How do I search for items?
+            </a>
+          </div>
+          <div id="collapseSearchingOne" class="collapse show" data-bs-parent="#accordionSearching">
+            <div class="card-body">
+              Use the "Browse Items" page where you can search by keywords, filter by category, location, item type (lost/found), and status. The search is real-time and updates as you type.
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseSearchingTwo">
+              Can I search without creating an account?
+            </a>
+          </div>
+          <div id="collapseSearchingTwo" class="collapse" data-bs-parent="#accordionSearching">
+            <div class="card-body">
+              Yes, you can browse and search for items without an account. However, you need to register to post items or view full contact details.
+            </div>
+          </div>
+        </div>
+
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseSearchingThree">
+              What do the different item statuses mean?
+            </a>
+          </div>
+          <div id="collapseSearchingThree" class="collapse" data-bs-parent="#accordionSearching">
+            <div class="card-body">
+              Active: Item is still lost/available. Claimed: Someone has claimed the item but handover may be pending. Resolved: Item has been successfully returned to its owner.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseSearchingFour">
+              How do I contact someone about their item?
+            </a>
+          </div>
+          <div id="collapseSearchingFour" class="collapse" data-bs-parent="#accordionSearching">
+            <div class="card-body">
+              Click "View Details" on any item to see the contact information provided by the poster. You can then reach out via email or phone to arrange pickup or return.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+   <div class="tab-pane fade" id="safety" role="tabpanel" aria-labelledby="safety-tab">
+    <div class="container mt-3">
+      <div id="accordionSafety">
+        <div class="card">
+         <div class="card-header">
+          <a class="btn" data-bs-toggle="collapse" href="#collapseSafetyOne">
+            Is my contact information safe?
+          </a>
+         </div>
+         <div id="collapseSafetyOne" class="collapse show" data-bs-parent="#accordionSafety">
+          <div class="card-body">
+            Your contact information is only visible to registered users when they view item details. We recommend using email as your primary contact method for safety.
+          </div>
+         </div>
+        </div>
+        <div class="card">
+         <div class="card-header">
+          <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseSafetyTwo">
+            How do I safely meet someone to return/claim an item?
+          </a>
+         </div>
+         <div id="collapseSafetyTwo" class="collapse" data-bs-parent="#accordionSafety">
+          <div class="card-body">
+            Always meet in public places during daylight hours. Consider bringing a friend and inform others about your meeting. Popular meeting spots include libraries, coffee shops, or police stations.
+          </div>
+         </div>
+        </div>
+
+        <div class="card">
+         <div class="card-header">
+          <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseSafetyThree">
+            What should I do if I encounter inappropriate content?
+          </a>
+         </div>
+         <div id="collapseSafetyThree" class="collapse" data-bs-parent="#accordionSafety">
+          <div class="card-body">
+            You can report inappropriate content or behavior using our "Report Issue" page. Select "Inappropriate Content" as the issue type and provide details. Our team will review and take appropriate action.
+          </div>
+         </div>
+        </div>
+
+        <div class="card">
+         <div class="card-header">
+          <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseSafetyFour">
+            How do I verify if an item belongs to someone claiming it?
+          </a>
+         </div>
+         <div id="collapseSafetyFour" class="collapse" data-bs-parent="#accordionSafety">
+          <div class="card-body">
+            Ask specific questions about the item that only the true owner would know, such as what was inside a wallet, specific scratches or marks, or where exactly it was lost.
+          </div>
+         </div>
+        </div>
+      </div>
+     </div>
+    </div>
+
+  <div class="tab-pane fade" id="account" role="tabpanel" aria-labelledby="account-tab">
+  <div class="container mt-3">
+    <div id="accordionAccount">
+      <div class="card">
+       <div class="card-header">
+        <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseAccountOne">
+          How do I reset my password?
+        </a>
+       </div>
+       <div id="collapseAccountOne" class="collapse" data-bs-parent="#accordionAccount">
+        <div class="card-body">
+          Currently, password reset functionality is being developed. If you're locked out of your account, please contact support through the "Report Issue" page.
+        </div>
+       </div>
+      </div>
+      <div class="card">
+       <div class="card-header">
+        <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseAccountTwo">
+          Can I change my email address?
+        </a>
+       </div>
+       <div id="collapseAccountTwo" class="collapse" data-bs-parent="#accordionAccount">
+        <div class="card-body">
+          Email address changes are not currently available through the interface. Please contact support if you need to update your email address.
+        </div>
+       </div>
+      </div>
+
+      <div class="card">
+       <div class="card-header">
+        <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseAccountThree">
+          How do I delete my account?
+        </a>
+       </div>
+       <div id="collapseAccountThree" class="collapse" data-bs-parent="#accordionAccount">
+        <div class="card-body">
+          To delete your account, please contact support through the "Report Issue" page. We'll help you remove your account and associated data
+        </div>
+       </div>
+      </div>
+
+      <div class="card">
+       <div class="card-header">
+        <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseAccountFour">
+          What happens to my posts if I delete my account?
+        </a>
+       </div>
+       <div id="collapseAccountFour" class="collapse" data-bs-parent="#accordionAccount">
+        <div class="card-body">
+          When you delete your account, all your posted items will also be removed from the platform. Make sure to resolve any active items before account deletion.
+        </div>
+       </div>
+      </div>
+    </div>
+   </div>
+  </div>
+
+  <div class="tab-pane fade" id="technical" role="tabpanel" aria-labelledby="technical-tab">
+   <div class="container mt-3">
+      <div id="accordionTechnical">
+        <div class="card">
+          <div class="card-header">
+            <a class="btn" data-bs-toggle="collapse" href="#collapseTechnicalOne">
+              The website is not working properly. What should I do?
+            </a>
+          </div>
+          <div id="collapseTechnicalOne" class="collapse show" data-bs-parent="#accordionTechnical">
+            <div class="card-body">
+              Please use our "Report Issue" page to describe the problem. Include details about what you were trying to do, what happened, and what browser you're using.
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseTechnicalTwo">
+              Can I use FindIt on my mobile phone?
+            </a>
+          </div>
+          <div id="collapseTechnicalTwo" class="collapse" data-bs-parent="#accordionTechnical">
+            <div class="card-body">
+              Currently FindIt is only availiable on desktop. Our team is working behind the scenes to provide FindIt as a mobile application soon.
+            </div>
+          </div>
+        </div>
+
+         <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseTechnicalThree">
+              Which browsers are supported?
+            </a>
+          </div>
+          <div id="collapseTechnicalThree" class="collapse" data-bs-parent="#accordionTechnical">
+            <div class="card-body">
+              FindIt works best on modern browsers including Chrome, Firefox, Safari, and Edge. Make sure your browser is updated to the latest version for optimal performance.
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <a class="collapsed btn" data-bs-toggle="collapse" href="#collapseTechnicalFour">
+              How do I report a bug or request a feature?
+            </a>
+          </div>
+          <div id="collapseTechnicalFour" class="collapse" data-bs-parent="#accordionTechnical">
+            <div class="card-body">
+              Use the "Report Issue" page and select either "Technical Issue" for bugs or "Feature Request" for new features. Provide as much detail as possible to help us understand your request.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div style="height: 100px;"></div>
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Left Column -->
+    <div class="footer-left">
+      
+       <h2 class="logo-text" style="display: flex; align-items: center; gap: 8px;">
+        <a href="home.html">
+          <img src="image/logo.png" alt="TraceMate Logo" class="logo" style="height: 32px; width: auto; ">
+        </a>TraceMate
+       
+      </h2>
+      <p>We Will Find What You Lost</p>
+
+      <div class="license">
+         <!--<i class="fas fa-scale-balanced"></i>  -->
+        <div>
+          <strong></strong>
+          <!-- <p>All content (UI elements) on this site are published under the <a href="#">MIT License</a>.</p> -->
+        </div>
+      </div>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-discord"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+
+    <!-- Right Column -->
+    <div class="footer-links">
+      <div>
+        <h4>Resources</h4>
+         <a href=home.html>Home</a>
+          <a href="browse.html">Browse Items</a>
+            <a href=report.html>Report Issue</a>
+           <a href=faq.html>FAQs</a>
+            <a href=login.html>login</a>
+            
+      </div>
+
+      <div>
+        <h4>Information</h4>
+        <a href="#">Give feedback</a>
+        <a href="#">Report bug</a>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Terms and Conditions</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Cookie policy</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="footer-bottom">2025 . All rights reserved. – TraceMate.com</p>
+</footer>
+
+
+
+</body>
+
+
+</html>
+<!--<footer class="mt-5 text-center text-white bg-dark w-100">
+  <p>&copy; 2025 Lost & Found</p>
+  <p class="text-secondary">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Incidunt consequuntur amet culpa cum itaque neque.</p>
+  <div class="row mt-5 ">
+    <div class="col">
+      <a class="nav-link text-white" href="home.html">Home</a>
+    </div>
+    <div class="col">
+      <a class="nav-link text-white" href="#">Browse Items</a>
+    </div>
+
+    <div class="col">
+      <a class="nav-link text-white" href="#">FAQ</a>
+    </div>
+
+    <div class="col">
+      <a class="nav-link text-white" href="report.html">Report Issue</a>
+    </div>
+
+    <div class="col">
+      <a class="nav-link text-white" href="login.html">Login</a>
+    </div>
+
+    <div class="col">
+      <a class="nav-link text-white" href="register.html">Register</a>
+    </div>    
+
+  </div>
+
+  <div class="row mt-5">
+    <div class="col">
+      <i class="fa-brands fa-facebook"></i>
+    </div>
+
+    <div class="col">
+      <i class="fa-brands fa-linkedin"></i>
+    </div>
+
+    <div class="col">
+      <i class="fa-brands fa-instagram"></i>
+    </div>
+
+    <div class="col">
+      <i class="fa-brands fa-whatsapp"></i>
+    </div>
+
+    <div class="col">
+      <i class="fa-brands fa-github"></i>
+    </div>
+  </div>
+</footer>-->
